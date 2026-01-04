@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("Bg.png");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.h3{
+    color: #00873E;
+}
+.but{
+    background-color: #00873E;
+    border: none;
+    color: white;
+    width: 112px;
+    height: 54px;
+    border-radius: 8px;
+}
+.btn{
+    border: none;
+    background-color: white;
+    margin-bottom: 5px;
+}
+.but:hover{
+    background-color: white;
+    cursor: pointer;
+    transition: 0.5s;
+    color: black;
+}
+.btn:hover{
+    cursor: pointer;
+    transition: 0.5s;
+    background-color: #00873E;
+    color: white;
+    width: 112px;
+    height: 54px;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+.head{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+}
+.four{
+    display: flex;
+    gap: 80px;
+    margin-top: 27px
+}
+.two{
+    display: flex;
+    gap: 34px;
+    margin-top: 15px;
+}
+.h1{
+    color: #333333;
+    width: 545px;
+    font-size: 65px;
+}
+.p{
+    font-size: 18px;
+    width: 472px;
+    margin-top: 20px;
+}
+.now{
+    color: white;
+    background-color: #00873E;
+    border: none;
+    width: 226px;
+    height: 58px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+.main{
+    display: flex;
+    margin: 0px 203px;
+    align-items: center;
+    gap: 154px;
+}
+.img{
+    margin-top: 40px;
+    margin-left: 203px;
+}
